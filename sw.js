@@ -3,7 +3,7 @@
 // 新しい置き場を作って古い置き場を捨てる。中身の変わっていないファイルは古い置き場から移す（更新のたびに全部を取り直さない）。
 // 公開の形（tools/web/stage.py）では、プログラムは版ごとの箱 v/<VERSION>/ に入り、PRECACHE もその場所に書き換わる。
 
-const VERSION = '4a2e9398623c';
+const VERSION = 'd5529f7bafba';
 const PRECACHE = {
   'assets/AssetManifest.bin': 'ac37296ceb0074d7',
   'assets/AssetManifest.bin.json': '099e5f99d7282c25',
@@ -49,19 +49,19 @@ const PRECACHE = {
   'assets/assets/kimarite/yoritaoshi.jpg': '062163a51663bd51',
   'assets/fonts/MaterialIcons-Regular.otf': '33b8662343b202ce',
   'assets/packages/cupertino_icons/assets/CupertinoIcons.ttf': '3d90c370aa4cf00d',
-  'v/4a2e9398623c/assets/packages/forge2d/lib/src/backend/wasm/box2d.wasm': '33cfc1f30ef9aa3e',
+  'v/d5529f7bafba/assets/packages/forge2d/lib/src/backend/wasm/box2d.wasm': '33cfc1f30ef9aa3e',
   'assets/shaders/ink_sparkle.frag': '2dca5ab93d4ec29e',
   'assets/shaders/stretch_effect.frag': 'ab412f07a5b9b50b',
-  'v/4a2e9398623c/canvaskit/canvaskit.js': '7361b744487f9826',
-  'v/4a2e9398623c/canvaskit/canvaskit.wasm': '6bdfaa51c76845c0',
-  'v/4a2e9398623c/flutter_bootstrap.js': '96fe6b4df16f4579',
+  'v/d5529f7bafba/canvaskit/canvaskit.js': '7361b744487f9826',
+  'v/d5529f7bafba/canvaskit/canvaskit.wasm': '6bdfaa51c76845c0',
+  'v/d5529f7bafba/flutter_bootstrap.js': '96fe6b4df16f4579',
   'icons/apple-touch-icon.png': '2eb8cb3a30175557',
   'icons/favicon-32.png': 'd5043d4d3c6e1ea5',
   'icons/icon-192.png': '8ce3572059044ded',
   'icons/icon-512.png': 'd906c3407cfba853',
   'icons/icon-maskable-512.png': '6aa2f53178d260bd',
-  'index.html': '4a2e9398623c',
-  'v/4a2e9398623c/main.dart.js': '6107161dc1926f07',
+  'index.html': 'd5529f7bafba',
+  'v/d5529f7bafba/main.dart.js': '1c5dadc2d6598e2f',
   'manifest.webmanifest': 'ed06b9f5c5e57911',
 };
 // @@PRECACHE_END
